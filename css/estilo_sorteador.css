@@ -1,0 +1,121 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    color: #ffffff;
+    font-size: 42px;
+    margin-bottom: 30px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Formulário */
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Campos numéricos */
+input[type="number"] {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #764ba2;
+    box-shadow: 0 0 8px rgba(118, 75, 162, 0.3);
+}
+
+/* Botão sortear */
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(102, 126, 234, 0.4);
+}
+
+input[type="submit"]:active {
+    transform: scale(0.97);
+}
+
+/* Resultado do sorteio */
+h2#sorteado {
+    margin-top: 30px;
+    padding: 20px 35px;
+    min-width: 200px;
+    text-align: center;
+    color: #764ba2;
+    background-color: #ffffff;
+    border-radius: 15px;
+    font-size: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: aparecer 0.5s ease;
+}
+
+/* Animação */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+    h2#sorteado {
+        font-size: 25px;
+    }
+}
